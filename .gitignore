@@ -1,0 +1,19 @@
+# 排除克隆的其他仓库
+MetaGPT/
+skills/
+one-person-businesses-methodology/
+feicaicontent/
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Claude Code
+.claude/
+
+# 编辑器
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
